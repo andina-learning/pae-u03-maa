@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 440" width="1200" height="440" role="img"
+     aria-label="A la izquierda, dos estudiantes, uno encima del otro, cada uno con un globo de pensamiento: en el del primero, una hoja y un lápiz con un visto; en el del segundo, la misma hoja y el mismo lápiz con una equis. Los dos globos van dentro de un marco amarillo. A la derecha, el mismo plazo de tres semanas para los dos, que termina en una línea con banderín. En el carril del primero, el lunes de la primera semana hay un borrador de trazos irregulares, unos días después el mismo borrador con correcciones y, antes del plazo, la hoja entregada con su visto. En el carril del segundo, los días de las tres semanas están vacíos y, en el último, junto a la línea del plazo, aparece una hoja ladeada con apenas dos renglones.">
+  <!-- Ilustración de marca · Universidad Andina Virtual · pae-u03-maa · tema2 (apertura, después de los dos párrafos que abren el tema)
+       Concepto (DI): «Piense en dos estudiantes de un mismo grupo que deben escribir su primer artículo académico […] Uno
+       empieza el lunes, produce un borrador pobre, lo corrige y entrega a tiempo. El otro pospone durante tres semanas,
+       entrega a último momento […]. La diferencia […] está en lo que cada uno cree sobre su capacidad de llevarla a cabo».
+       Dos carriles del mismo plazo de tres semanas; a la izquierda, lo que cada uno cree. No dibuja las tarjetas de 2.1
+       (fotos 02, 03 y 04 del diseñador). Guion en insumos/ILUSTRACIONES.md.
+       Único amarillo: el marco de las dos creencias, donde está la diferencia. Sin texto. -->
+  <defs>
+    <linearGradient id="ilu-creencia-capacidad-fondo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%"   stop-color="#E6F3FA"/>
+      <stop offset="55%"  stop-color="#E8EDF5"/>
+      <stop offset="100%" stop-color="#F5F8FB"/>
+    </linearGradient>
+    <clipPath id="ilu-creencia-capacidad-corte"><rect width="1200" height="440" rx="18"/></clipPath>
+    <filter id="ilu-creencia-capacidad-sombra" x="-80%" y="-80%" width="260%" height="260%">
+      <feDropShadow dx="0" dy="14" stdDeviation="18" flood-color="#132B41" flood-opacity="0.16"/>
+    </filter>
+  </defs>
+
+  <g clip-path="url(#ilu-creencia-capacidad-corte)">
+    <rect width="1200" height="440" fill="url(#ilu-creencia-capacidad-fondo)"/>
+    <circle cx="760" cy="120" r="210" fill="#FFFFFF" opacity=".5"/>
+
+    <!-- ══ El mismo plazo para los dos: tres semanas (bajo los carriles; la esquina superior derecha queda libre para la lupa) ══ -->
+    <rect x="380" y="404" width="236" height="14" rx="7" fill="#00417B"/><rect x="634" y="404" width="236" height="14" rx="7" fill="#00417B"/><rect x="888" y="404" width="236" height="14" rx="7" fill="#00417B"/>
+    <!-- suelos de los dos carriles -->
+    <rect x="40" y="226" width="1120" height="5" rx="2.5" fill="#1C4578" opacity=".35"/>
+    <rect x="40" y="386" width="1120" height="5" rx="2.5" fill="#1C4578" opacity=".35"/>
+    <rect x="380" y="198" width="44" height="28" rx="6" fill="#3A93D0" stroke="#00417B" stroke-width="2" stroke-opacity=".35"/><rect x="428" y="198" width="44" height="28" rx="6" fill="#FFFFFF" stroke="#00417B" stroke-width="2" stroke-opacity=".35"/><rect x="476" y="198" width="44" height="28" rx="6" fill="#FFFFFF" stroke="#00417B" stroke-width="2" stroke-opacity=".35"/><rect x="524" y="198" width="44" height="28" rx="6" fill="#3A93D0" stroke="#00417B" stroke-width="2" stroke-opacity=".35"/><rect x="572" y="198" width="44" height="28" rx="6" fill="#FFFFFF" stroke="#00417B" stroke-width="2" stroke-opacity=".35"/><rect x="634" y="198" width="44" height="28" rx="6" fill="#FFFFFF" stroke="#00417B" stroke-width="2" stroke-opacity=".35"/><rect x="682" y="198" width="44" height="28" rx="6" fill="#FFFFFF" stroke="#00417B" stroke-width="2" stroke-opacity=".35"/><rect x="730" y="198" width="44" height="28" rx="6" fill="#FFFFFF" stroke="#00417B" stroke-width="2" stroke-opacity=".35"/><rect x="778" y="198" width="44" height="28" rx="6" fill="#FFFFFF" stroke="#00417B" stroke-width="2" stroke-opacity=".35"/><rect x="826" y="198" width="44" height="28" rx="6" fill="#FFFFFF" stroke="#00417B" stroke-width="2" stroke-opacity=".35"/><rect x="888" y="198" width="44" height="28" rx="6" fill="#FFFFFF" stroke="#00417B" stroke-width="2" stroke-opacity=".35"/><rect x="936" y="198" width="44" height="28" rx="6" fill="#FFFFFF" stroke="#00417B" stroke-width="2" stroke-opacity=".35"/><rect x="984" y="198" width="44" height="28" rx="6" fill="#3A93D0" stroke="#00417B" stroke-width="2" stroke-opacity=".35"/><rect x="1032" y="198" width="44" height="28" rx="6" fill="#FFFFFF" stroke="#00417B" stroke-width="2" stroke-opacity=".35"/><rect x="1080" y="198" width="44" height="28" rx="6" fill="#FFFFFF" stroke="#00417B" stroke-width="2" stroke-opacity=".35"/><rect x="380" y="358" width="44" height="28" rx="6" fill="#FFFFFF" stroke="#00417B" stroke-width="2" stroke-opacity=".35"/><rect x="428" y="358" width="44" height="28" rx="6" fill="#FFFFFF" stroke="#00417B" stroke-width="2" stroke-opacity=".35"/><rect x="476" y="358" width="44" height="28" rx="6" fill="#FFFFFF" stroke="#00417B" stroke-width="2" stroke-opacity=".35"/><rect x="524" y="358" width="44" height="28" rx="6" fill="#FFFFFF" stroke="#00417B" stroke-width="2" stroke-opacity=".35"/><rect x="572" y="358" width="44" height="28" rx="6" fill="#FFFFFF" stroke="#00417B" stroke-width="2" stroke-opacity=".35"/><rect x="634" y="358" width="44" height="28" rx="6" fill="#FFFFFF" stroke="#00417B" stroke-width="2" stroke-opacity=".35"/><rect x="682" y="358" width="44" height="28" rx="6" fill="#FFFFFF" stroke="#00417B" stroke-width="2" stroke-opacity=".35"/><rect x="730" y="358" width="44" height="28" rx="6" fill="#FFFFFF" stroke="#00417B" stroke-width="2" stroke-opacity=".35"/><rect x="778" y="358" width="44" height="28" rx="6" fill="#FFFFFF" stroke="#00417B" stroke-width="2" stroke-opacity=".35"/><rect x="826" y="358" width="44" height="28" rx="6" fill="#FFFFFF" stroke="#00417B" stroke-width="2" stroke-opacity=".35"/><rect x="888" y="358" width="44" height="28" rx="6" fill="#FFFFFF" stroke="#00417B" stroke-width="2" stroke-opacity=".35"/><rect x="936" y="358" width="44" height="28" rx="6" fill="#FFFFFF" stroke="#00417B" stroke-width="2" stroke-opacity=".35"/><rect x="984" y="358" width="44" height="28" rx="6" fill="#FFFFFF" stroke="#00417B" stroke-width="2" stroke-opacity=".35"/><rect x="1032" y="358" width="44" height="28" rx="6" fill="#FFFFFF" stroke="#00417B" stroke-width="2" stroke-opacity=".35"/><rect x="1080" y="358" width="44" height="28" rx="6" fill="#3A93D0" stroke="#00417B" stroke-width="2" stroke-opacity=".35"/>
+    <!-- el día de la entrega: la línea del plazo y su banderín -->
+    <line x1="1150" y1="158" x2="1150" y2="420" stroke="#00417B" stroke-width="4" stroke-linecap="round"/>
+    <path d="M1150 158h30l-8 10 8 10h-30Z" fill="#00417B"/>
+
+    <!-- ══ Carril 1: empieza el lunes, borrador pobre, lo corrige, entrega a tiempo ══ -->
+    <line x1="452" y1="140" x2="498" y2="140" stroke="#3A93D0" stroke-width="5" stroke-linecap="round" stroke-dasharray="2 12"/>
+    <line x1="598" y1="140" x2="950" y2="140" stroke="#3A93D0" stroke-width="5" stroke-linecap="round" stroke-dasharray="2 12"/>
+    <!-- borrador pobre (el lunes) -->
+    <g transform="translate(363 88)">
+      <rect width="78" height="104" rx="7" fill="#FFFFFF" stroke="#00417B" stroke-width="3" filter="url(#ilu-creencia-capacidad-sombra)"/>
+      <path d="M14 22q11-7 22 0t28 0M14 42q8 6 17 0M14 62q14-7 28 0t11 0M14 81q7 4 14 0" fill="none" stroke="#132B41" stroke-opacity=".4" stroke-width="4" stroke-linecap="round"/>
+    </g>
+    <!-- lo corrige (unos días después) -->
+    <g transform="translate(507 88)">
+      <rect width="78" height="104" rx="7" fill="#FFFFFF" stroke="#00417B" stroke-width="3" filter="url(#ilu-creencia-capacidad-sombra)"/>
+      <path d="M14 22q11-7 22 0t28 0M14 42q8 6 17 0M14 62q14-7 28 0t11 0M14 81q7 4 14 0" fill="none" stroke="#132B41" stroke-opacity=".4" stroke-width="4" stroke-linecap="round"/>
+      <path d="M11 42h39" stroke="#3A93D0" stroke-width="5" stroke-linecap="round"/>
+      <ellipse cx="39" cy="62" rx="28" ry="11" fill="none" stroke="#3A93D0" stroke-width="4"/>
+      <path d="M42 81h22" stroke="#3A93D0" stroke-width="5" stroke-linecap="round"/>
+    </g>
+    <!-- entrega a tiempo -->
+    <g transform="translate(962 80)">
+      <rect width="84" height="112" rx="7" fill="#FFFFFF" stroke="#00417B" stroke-width="3" filter="url(#ilu-creencia-capacidad-sombra)"/>
+      <g fill="#132B41" opacity=".35">
+        <rect x="15" y="20" width="53" height="8" rx="4"/>
+        <rect x="15" y="39" width="45" height="8" rx="4"/>
+        <rect x="15" y="59" width="53" height="8" rx="4"/>
+      </g>
+      <path d="M28 87l10 10 20-21" fill="none" stroke="#3A93D0" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+
+    <!-- ══ Carril 2: pospone tres semanas, entrega a último momento ══ -->
+    <g transform="rotate(9 1096.5 299)">
+      <rect x="1060" y="250" width="73" height="98" rx="7" fill="#FFFFFF" stroke="#00417B" stroke-width="3" filter="url(#ilu-creencia-capacidad-sombra)"/>
+      <g fill="#132B41" opacity=".35">
+        <rect x="1074" y="272" width="31" height="7" rx="3.5"/>
+        <rect x="1074" y="289" width="20" height="7" rx="3.5"/>
+      </g>
+    </g>
+
+    <!-- ══ Los dos estudiantes ══ -->
+    <circle cx="104" cy="150" r="22" fill="#FFFFFF" stroke="#00417B" stroke-width="6"/>
+    <path d="M82 148A22 22 0 0 1 124 136Q110 144 82 148Z" fill="#00417B"/>
+    <path d="M72 226V206Q72 178 104 178Q136 178 136 206V226Z" fill="#00417B"/>
+
+    <circle cx="104" cy="310" r="22" fill="#FFFFFF" stroke="#3A93D0" stroke-width="6"/>
+    <path d="M126 308A22 22 0 0 0 84 296Q98 304 126 308Z" fill="#3A93D0"/>
+    <path d="M72 386V366Q72 338 104 338Q136 338 136 366V386Z" fill="#3A93D0"/>
+
+    <!-- ══ Lo que cada uno cree sobre su capacidad: ÚNICO AMARILLO (el marco de las dos creencias) ══ -->
+    <rect x="186" y="66" width="156" height="300" rx="16" fill="#FFFFFF" opacity=".45"/>
+    <rect x="186" y="66" width="156" height="300" rx="16" fill="none" stroke="#F0B443" stroke-width="6"/>
+
+    <!-- creencia del primero: puede escribirlo -->
+    <circle cx="146" cy="132" r="5" fill="#FFFFFF" stroke="#00417B" stroke-width="2.5"/>
+    <circle cx="166" cy="122" r="8" fill="#FFFFFF" stroke="#00417B" stroke-width="2.5"/>
+    <circle cx="264" cy="134" r="52" fill="#FFFFFF" stroke="#00417B" stroke-width="3" filter="url(#ilu-creencia-capacidad-sombra)"/>
+    <rect x="238" y="106" width="38" height="50" rx="4" fill="#FFFFFF" stroke="#00417B" stroke-width="3"/>
+    <g fill="#132B41" opacity=".35"><rect x="245" y="117" width="24" height="4" rx="2"/><rect x="245" y="127" width="18" height="4" rx="2"/><rect x="245" y="137" width="24" height="4" rx="2"/></g>
+    <path d="M266 150l22-28 7 5-22 28-9 3Z" fill="#00417B"/>
+    <circle cx="290" cy="158" r="14" fill="#3A93D0"/>
+    <path d="M283 158l5 5 9-10" fill="none" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <!-- creencia del segundo: «nunca se le dio escribir» -->
+    <circle cx="146" cy="292" r="5" fill="#FFFFFF" stroke="#3A93D0" stroke-width="2.5"/>
+    <circle cx="166" cy="282" r="8" fill="#FFFFFF" stroke="#3A93D0" stroke-width="2.5"/>
+    <circle cx="264" cy="294" r="52" fill="#FFFFFF" stroke="#3A93D0" stroke-width="3" filter="url(#ilu-creencia-capacidad-sombra)"/>
+    <rect x="238" y="266" width="38" height="50" rx="4" fill="#FFFFFF" stroke="#00417B" stroke-width="3"/>
+    <g fill="#132B41" opacity=".35"><rect x="245" y="277" width="24" height="4" rx="2"/><rect x="245" y="287" width="18" height="4" rx="2"/><rect x="245" y="297" width="24" height="4" rx="2"/></g>
+    <path d="M266 310l22-28 7 5-22 28-9 3Z" fill="#00417B"/>
+    <circle cx="290" cy="318" r="14" fill="#00417B"/>
+    <path d="M284 312l12 12M296 312l-12 12" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round"/>
+  </g>
+</svg>

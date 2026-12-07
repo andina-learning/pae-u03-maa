@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img"
+     aria-label="De noche, un estudiante solo, sentado frente a una computadora portátil abierta sobre un escritorio. En la pared, un reloj marca las diez y por la ventana se ven la luna y unas estrellas; en el suelo, junto a la silla, su maletín de trabajo. En la pantalla, enmarcada en amarillo, está abierta el aula virtual del curso.">
+  <!-- Ilustración de marca · Universidad Andina Virtual · pae-u03-maa · tema3 (apertura, después de «La respuesta honesta…»)
+       Concepto (DI): «¿Qué hace mi estudiante el martes a las diez de la noche, cuando abre el aula virtual después de nueve
+       horas de trabajo y nadie lo está mirando? La respuesta honesta es que el docente no lo controla. Lo que sí controla es
+       si el curso le ofrece o le niega las condiciones para organizarse».
+       Un estudiante solo, de noche, frente al aula virtual. No dibuja el docente (nadie lo está mirando) ni las fases del
+       ciclo (video de 3.1 y Tabla 5) ni qué condiciones ofrece el curso (el párrafo no las dice). Guion en insumos/ILUSTRACIONES.md.
+       Único amarillo: el marco de la pantalla del aula virtual, lo único que el docente controla. Sin texto.
+       Esquina superior derecha libre (x > 1050, y < 150) para la lupa del curso. -->
+  <defs>
+    <linearGradient id="ilu-martes-diez-noche-fondo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%"   stop-color="#E6F3FA"/>
+      <stop offset="55%"  stop-color="#E8EDF5"/>
+      <stop offset="100%" stop-color="#F5F8FB"/>
+    </linearGradient>
+    <clipPath id="ilu-martes-diez-noche-corte"><rect width="1200" height="420" rx="18"/></clipPath>
+    <filter id="ilu-martes-diez-noche-sombra" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="14" stdDeviation="18" flood-color="#132B41" flood-opacity="0.16"/>
+    </filter>
+  </defs>
+
+  <g clip-path="url(#ilu-martes-diez-noche-corte)">
+    <rect width="1200" height="420" fill="url(#ilu-martes-diez-noche-fondo)"/>
+    <circle cx="840" cy="150" r="210" fill="#FFFFFF" opacity=".5"/>
+
+    <!-- ══ El suelo ══ -->
+    <rect x="0" y="350" width="1200" height="70" fill="#B5E3EF" opacity=".35"/>
+    <rect x="48" y="348" width="1104" height="5" rx="2.5" fill="#1C4578" opacity=".35"/>
+
+    <g transform="translate(50 0)">
+    <!-- ══ La noche: la ventana ══ -->
+    <rect x="90" y="64" width="210" height="196" rx="10" fill="#132B41" stroke="#00417B" stroke-width="6"/>
+    <path d="M195 64V260M90 162H300" stroke="#FFFFFF" stroke-width="6" opacity=".9"/>
+    <circle cx="252" cy="110" r="22" fill="#FFFFFF"/>
+    <circle cx="264" cy="102" r="20" fill="#132B41"/>
+    <g fill="#FFFFFF" opacity=".85">
+      <circle cx="124" cy="96" r="3"/><circle cx="160" cy="128" r="2.5"/><circle cx="140" cy="200" r="3"/>
+      <circle cx="232" cy="214" r="2.5"/><circle cx="270" cy="238" r="3"/><circle cx="170" cy="236" r="2"/>
+    </g>
+
+    <!-- ══ Las diez ══ -->
+    <circle cx="420" cy="118" r="42" fill="#FFFFFF" stroke="#00417B" stroke-width="5" filter="url(#ilu-martes-diez-noche-sombra)"/>
+    <g stroke="#00417B" stroke-width="4" stroke-linecap="round" opacity=".45">
+      <line x1="420" y1="82" x2="420" y2="88"/><line x1="456" y1="118" x2="450" y2="118"/>
+      <line x1="420" y1="154" x2="420" y2="148"/><line x1="384" y1="118" x2="390" y2="118"/>
+    </g>
+    <g stroke="#00417B" stroke-linecap="round">
+      <line x1="420" y1="118" x2="399" y2="106" stroke-width="6"/>
+      <line x1="420" y1="118" x2="420" y2="88" stroke-width="4"/>
+    </g>
+    <circle cx="420" cy="118" r="4.5" fill="#00417B"/>
+
+    <!-- ══ Después de nueve horas de trabajo: el maletín ══ -->
+    <path d="M376 296V286Q376 279 383 279H401Q408 279 408 286V296" fill="none" stroke="#00417B" stroke-width="5"/>
+    <rect x="352" y="294" width="80" height="54" rx="8" fill="#00417B"/>
+    <rect x="352" y="312" width="80" height="4" fill="#FFFFFF" opacity=".35"/>
+
+    <!-- ══ La silla ══ -->
+    <rect x="460" y="176" width="12" height="104" rx="6" fill="#1C4578" opacity=".55"/>
+    <rect x="460" y="262" width="96" height="12" rx="6" fill="#1C4578" opacity=".55"/>
+    <path d="M472 274L462 348M546 274L556 348" stroke="#1C4578" stroke-width="7" stroke-linecap="round" opacity=".55"/>
+
+    <!-- ══ El estudiante, solo ══ -->
+    <rect x="500" y="250" width="104" height="20" rx="10" fill="#3A93D0"/>
+    <path d="M594 262V346" stroke="#3A93D0" stroke-width="18" stroke-linecap="round"/>
+    <path d="M490 266V224Q490 198 520 198Q550 198 550 224V266Z" fill="#3A93D0"/>
+    <circle cx="522" cy="168" r="22" fill="#FFFFFF" stroke="#3A93D0" stroke-width="6"/>
+    <path d="M500 166A22 22 0 0 1 542 154Q528 162 500 166Z" fill="#3A93D0" transform="scale(-1 1) translate(-1044 0)"/>
+    <path d="M544 226L660 250" stroke="#3A93D0" stroke-width="13" stroke-linecap="round"/>
+
+    <!-- ══ El escritorio ══ -->
+    <rect x="616" y="276" width="12" height="72" rx="4" fill="#00417B" opacity=".8"/>
+    <rect x="972" y="276" width="12" height="72" rx="4" fill="#00417B" opacity=".8"/>
+    <rect x="600" y="262" width="400" height="14" rx="5" fill="#00417B"/>
+
+    <!-- ══ El aula virtual en la pantalla: ÚNICO AMARILLO (el marco) ══ -->
+    <path d="M650 262L668 246H912L930 262Z" fill="#1C4578" opacity=".75"/>
+    <rect x="676" y="92" width="228" height="156" rx="12" fill="#F0B443" filter="url(#ilu-martes-diez-noche-sombra)"/>
+    <rect x="688" y="104" width="204" height="132" rx="5" fill="#FFFFFF"/>
+    <path d="M688 109Q688 104 693 104H887Q892 104 892 109V122H688Z" fill="#00417B"/>
+    <rect x="698" y="132" width="40" height="94" rx="4" fill="#E6F3FA"/>
+    <g fill="#3A93D0">
+      <rect x="748" y="134" width="134" height="16" rx="4"/>
+      <rect x="748" y="158" width="134" height="16" rx="4" opacity=".75"/>
+      <rect x="748" y="182" width="134" height="16" rx="4" opacity=".55"/>
+      <rect x="748" y="206" width="134" height="16" rx="4" opacity=".35"/>
+    </g>
+    </g>
+  </g>
+</svg>

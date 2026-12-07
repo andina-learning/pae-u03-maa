@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400" role="img"
+     aria-label="A la izquierda, la hoja de un trabajo entregado, con marcas de corrección en el margen, y junto a ella una persona docente. De su mano sale una línea punteada que pasa por encima de un estudiante y llega a una nota amarilla que el estudiante sostiene con el brazo extendido hacia la derecha. De la nota parte una flecha hacia una hoja de contorno punteado, todavía en blanco.">
+  <!-- Ilustración de marca · Universidad Andina Virtual · pae-u03-maa · introducción (apertura, después del primer párrafo)
+       Concepto (DI, primer párrafo de la Introducción): «La retroalimentación docente suele entenderse como un comentario
+       sobre el trabajo entregado, pero esta unidad la aborda como una intervención sobre lo que el estudiante hará después».
+       La hoja punteada no dice qué hará el estudiante: el DI no lo dice. No dibuja los tres marcos ni «la información que la
+       mayoría de los comentarios no contiene». Guion en insumos/ILUSTRACIONES.md.
+       Único amarillo: el comentario que el estudiante lleva hacia adelante. Sin texto. -->
+  <defs>
+    <linearGradient id="ilu-lo-que-hara-despues-fondo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%"   stop-color="#E6F3FA"/>
+      <stop offset="55%"  stop-color="#E8EDF5"/>
+      <stop offset="100%" stop-color="#F5F8FB"/>
+    </linearGradient>
+    <clipPath id="ilu-lo-que-hara-despues-corte"><rect width="1200" height="400" rx="18"/></clipPath>
+    <filter id="ilu-lo-que-hara-despues-sombra" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="14" stdDeviation="18" flood-color="#132B41" flood-opacity="0.16"/>
+    </filter>
+  </defs>
+
+  <g clip-path="url(#ilu-lo-que-hara-despues-corte)">
+    <rect width="1200" height="400" fill="url(#ilu-lo-que-hara-despues-fondo)"/>
+    <circle cx="600" cy="120" r="210" fill="#FFFFFF" opacity=".5"/>
+
+    <!-- ══ El suelo ══ -->
+    <rect x="0" y="330" width="1200" height="70" fill="#B5E3EF" opacity=".35"/>
+    <rect x="48" y="328" width="1104" height="5" rx="2.5" fill="#1C4578" opacity=".35"/>
+
+    <!-- ══ El trabajo entregado, con su comentario en el margen ══ -->
+    <g transform="rotate(-3 155 196)">
+      <rect x="80" y="96" width="150" height="200" rx="8" fill="#FFFFFF" stroke="#00417B" stroke-width="3" filter="url(#ilu-lo-que-hara-despues-sombra)"/>
+      <g fill="#132B41" opacity=".35">
+        <rect x="100" y="122" width="96" height="7" rx="3.5"/>
+        <rect x="100" y="142" width="110" height="7" rx="3.5"/>
+        <rect x="100" y="162" width="84" height="7" rx="3.5"/>
+        <rect x="100" y="196" width="110" height="7" rx="3.5"/>
+        <rect x="100" y="216" width="102" height="7" rx="3.5"/>
+        <rect x="100" y="236" width="70" height="7" rx="3.5"/>
+        <rect x="100" y="262" width="96" height="7" rx="3.5"/>
+      </g>
+      <g fill="none" stroke="#3A93D0" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M200 160l6 7 12-16"/>
+        <ellipse cx="136" cy="219" rx="40" ry="13"/>
+        <path d="M100 276H180"/>
+      </g>
+    </g>
+
+    <!-- ══ Quien retroalimenta ══ -->
+    <circle cx="320" cy="206" r="22" fill="#FFFFFF" stroke="#00417B" stroke-width="6"/>
+    <path d="M298 204A22 22 0 0 1 340 192Q326 200 298 204Z" fill="#00417B"/>
+    <path d="M288 330V262Q288 234 320 234Q352 234 352 262V330Z" fill="#00417B"/>
+    <path d="M346 256L398 222" stroke="#00417B" stroke-width="13" stroke-linecap="round"/>
+
+    <!-- ══ La entrega: del docente al estudiante ══ -->
+    <path d="M408 212Q540 40 690 140" fill="none" stroke="#3A93D0" stroke-width="7" stroke-linecap="round" stroke-dasharray="2 16"/>
+
+    <!-- ══ El estudiante ══ -->
+    <circle cx="620" cy="206" r="22" fill="#FFFFFF" stroke="#3A93D0" stroke-width="6"/>
+    <path d="M598 204A22 22 0 0 1 640 192Q626 200 598 204Z" fill="#3A93D0" transform="scale(-1 1) translate(-1240 0)"/>
+    <path d="M588 330V262Q588 234 620 234Q652 234 652 262V330Z" fill="#3A93D0"/>
+    <path d="M646 256L700 222" stroke="#3A93D0" stroke-width="13" stroke-linecap="round"/>
+
+    <!-- ══ Hacia lo que hará después ══ -->
+    <g fill="none" stroke="#00417B" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+      <line x1="790" y1="200" x2="886" y2="200"/>
+      <path d="M872 186L888 200L872 214"/>
+    </g>
+    <rect x="930" y="96" width="150" height="200" rx="8" fill="#FFFFFF" opacity=".55"/>
+    <rect x="930" y="96" width="150" height="200" rx="8" fill="none" stroke="#3A93D0" stroke-width="7" stroke-linecap="round" stroke-dasharray="2 16"/>
+    <g stroke="#3A93D0" stroke-width="7" stroke-linecap="round" stroke-dasharray="2 16" opacity=".9">
+      <line x1="952" y1="134" x2="1052" y2="134"/>
+      <line x1="952" y1="174" x2="1058" y2="174"/>
+      <line x1="952" y1="214" x2="1040" y2="214"/>
+      <line x1="952" y1="254" x2="1050" y2="254"/>
+    </g>
+
+    <!-- ══ El comentario en manos del estudiante: ÚNICO AMARILLO ══ -->
+    <g transform="rotate(-6 726 196)" filter="url(#ilu-lo-que-hara-despues-sombra)">
+      <rect x="690" y="150" width="72" height="92" rx="7" fill="#F0B443"/>
+    </g>
+    <g transform="rotate(-6 726 196)" fill="#132B41" opacity=".5">
+      <rect x="702" y="166" width="48" height="6" rx="3"/>
+      <rect x="702" y="180" width="40" height="6" rx="3"/>
+      <rect x="702" y="194" width="48" height="6" rx="3"/>
+      <rect x="702" y="208" width="30" height="6" rx="3"/>
+    </g>
+  </g>
+</svg>
